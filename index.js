@@ -116,7 +116,7 @@ app.delete('/api/estudiantes/:id', (req, res) => {
   res.status(200).json({
     mensaje: "Estudiante eliminado correctamente.",
     registroEliminado: estudianteEliminado
-  });
+  });node --watch index.js
 });
 
 // Inicio del servidor
